@@ -16,9 +16,10 @@ It means not using HashCash concept for Proofing their works.
 # Proof of Model
  Proof of Model is a new type of proof-of-work for making consensus in decentralized block-chain network.Proof of model is that Proofing improvement of DeepLearn(DL) model using computing.
 # How to use.
-(# TBD)
-# How to get Oz?
 See [this page](https://github.com/Qurioz/Qurioz/wiki/Usage)
+
+# How to get Oz?
+(# TBD)
 
 # What is Oz price unit?
  ```math
