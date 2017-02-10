@@ -18,7 +18,8 @@ It means not using HashCash concept for Proofing their works.
 # How to use.
 (# TBD)
 # How to get Oz?
-(# TBD)
+See [this page](https://github.com/Qurioz/Qurioz/wiki/Usage)
+
 # What is Oz price unit?
  ```math
  1 Oz = 10^3 mOz = 10^4 q = 10^8 hiroshi
