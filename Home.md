@@ -1,5 +1,5 @@
 Welcome to the Qurioz wiki!
-this wiki is for white paper of Quiroz.
+this wiki is for people who wants to contribute with Quiroz.
 
 # Index
  - [WhitePaper](https://github.com/Qurioz/Qurioz/wiki/White-paper)
