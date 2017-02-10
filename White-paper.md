@@ -16,12 +16,15 @@ It means not using HashCash concept for Proofing their works.
 # Proof of Model
  Proof of Model is a new type of proof-of-work for making consensus in decentralized block-chain network.Proof of model is that Proofing improvement of DeepLearn(DL) model using computing.
 # How to use.
+(# TBD)
 # How to get Oz?
-
+(# TBD)
 # What is Oz price unit?
  ```math
  1 Oz = 10^3 mOz = 10^4 q = 10^8 hiroshi
  ```
+ hiroshi is currently the smallest unit of the Quiroz currency recorded on Qurioz block-chain.
+The source code also uses hiroshi when specifying an amount of Oz in Qurioz.
 
 # Appendix
 (^1):[HashCash.org](http://www.hashcash.org)
