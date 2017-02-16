@@ -19,7 +19,7 @@ It means not using HashCash concept for Proofing their works.
 See [this page](https://github.com/Qurioz/Qurioz/wiki/Usage)
 
 # Computing resource exchanging
- Good example, [Golem]() is an one of sharing computing resource using block-chain systems. they say
+ Good example, [Golem](https://github.com/golemfactory/golem) is an one of sharing computing resource using block-chain systems. they say
 
 > The aim of the Golem project is to create a global prosumer market for computing power, in which producers may sell spare CPU time of their personal computers and consumers may acquire resources for computation-intensive tasks.
 
